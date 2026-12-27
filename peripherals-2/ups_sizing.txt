@@ -1,0 +1,17 @@
+Dr. Patel's Dental Clinic - Reception UPS Sizing
+Location: Satellite, Ahmedabad
+
+Purpose: Estimate a suitable UPS rating for a laptop charger, monitor and Wi-Fi router.
+
+DEVICE POWER VALUES
+HP laptop charger: 65 W (actual charger label: 19.5 V x 3.33 A = 64.935 W, rounded)
+Monitor: 30 W (EXAMPLE ONLY - no monitor available to inspect)
+Wi-Fi router: 12 W (EXAMPLE ONLY - no router available to inspect)
+
+CALCULATION
+Total power = 65 + 30 + 12 = 107 W
+Base VA = total watts / 0.6 = 107 / 0.6 = 178.33 VA
+With 25% headroom = 178.33 x 1.25 = 222.92 VA
+Available sizes = 600, 850, 1000, 1500 VA
+Selected UPS = 600 VA (smallest listed size above 222.92 VA)
+

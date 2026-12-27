@@ -1,0 +1,25 @@
+Dr. Patel's Dental Clinic
+Satellite, Ahmedabad
+Laptop Power Profile
+
+Device: HP Pavilion 15 laptop
+
+CHARGER LABEL DETAILS
+Input voltage range: 100-240 V AC
+Input current: 1.7 A
+Input frequency: 50-60 Hz
+Output voltage: 19.5 V DC
+Output current: 3.33 A
+Output power calculation: 19.5 V x 3.33 A = 64.935 W (approximately 65 W)
+
+BATTERY REPORT DETAILS
+Battery name: Primary
+Manufacturer: HP
+Chemistry: Lithium-ion (LION)
+Design capacity: 30,708 mWh
+Full charge capacity: 30,708 mWh
+Cycle count: 136
+Battery wear calculation: (30,708 - 30,708) / 30,708 x 100 = 0%
+Battery wear percentage: 0%
+
+Source: Laptop charger label and Windows powercfg /batteryreport.
