@@ -1,0 +1,47 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261227115336
+Username: ISH\Kishu_
+RunAs User: ISH\Kishu_
+Configuration Name: 
+Machine: ISH (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 14032
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Users\Kashish\Documents\spooler_fault_log.txt
+PS C:\Users\Kashish\Documents> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+
+
+PS C:\Users\Kashish\Documents> Stop-Service Spooler
+PS C:\Users\Kashish\Documents> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Stopped  Spooler            Print Spooler
+
+
+PS C:\Users\Kashish\Documents> Start-Service Spooler
+PS C:\Users\Kashish\Documents> Get-Service Spooler
+
+Status   Name               DisplayName
+------   ----               -----------
+Running  Spooler            Print Spooler
+
+
+PS C:\Users\Kashish\Documents> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261227115648
+**********************
